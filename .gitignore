@@ -1,1 +1,6 @@
 .vercel
+
+# Personal media: deployed to the live site but kept out of the public repo
+assets/docs/Muneeb_Ur_Rehman_Resume.pdf
+assets/img/muneeb-ur-rehman.jpeg
+assets/img/muneeb-ur-rehman-passport.jpeg
