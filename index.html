@@ -1,0 +1,1196 @@
+<!doctype html>
+<html lang="en" data-theme="night">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio of Muneeb Ur Rehman, a 7th-semester BS Computer Science student (UMT Lahore) preparing for entry-level AI/ML Engineer roles in Lahore, focused on Machine Learning, Deep Learning, Computer Vision, LLMs, RAG, and LoRA."
+    />
+    <meta name="author" content="Muneeb Ur Rehman" />
+    <meta name="theme-color" content="#0c0d0f" />
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Muneeb Ur Rehman | Aspiring AI & Machine Learning Engineer" />
+    <meta
+      property="og:description"
+      content="Career-based portfolio featuring computer vision, deep learning, C++ systems, and Bootstrap/PHP projects, detailed case studies, a 12-month roadmap, and learning journal."
+    />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Pre-paint theme sync (prevents flash of wrong theme) -->
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("muneeb-theme");
+          if (t !== "day" && t !== "night") t = "night";
+          document.documentElement.setAttribute("data-theme", t);
+          document.documentElement.style.colorScheme = t === "day" ? "light" : "dark";
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- Google Fonts (matches template typography) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap 5.3 CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Custom Studio Theme -->
+    <link rel="stylesheet" href="assets/css/styles.css" />
+
+    <title>Muneeb Ur Rehman | Aspiring AI &amp; Machine Learning Engineer</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <div class="site">
+      <div class="site__grain" aria-hidden="true"></div>
+
+      <!-- ── Module 12: Responsive Navigation (Bootstrap 5 Navbar) ── -->
+      <nav class="navbar navbar-expand-xl topbar" aria-label="Primary navigation">
+        <div class="container-fluid topbar__inner">
+          <a class="topbar__brand" href="#top" aria-label="Muneeb Ur Rehman Home">
+            <span class="topbar__brand-mark" aria-hidden="true">M</span>
+            <span>Muneeb</span>
+          </a>
+
+          <div class="d-flex align-items-center gap-2 order-xl-3">
+            <button
+              type="button"
+              class="theme-toggle"
+              id="themeToggle"
+              aria-label="Switch to day mode"
+              aria-pressed="false"
+              title="Toggle day / night theme"
+            >
+              <span class="theme-toggle__track" aria-hidden="true">
+                <span class="theme-toggle__thumb theme-toggle__thumb--night" id="themeThumb">
+                  <span class="theme-toggle__icon"></span>
+                </span>
+              </span>
+              <span class="theme-toggle__label" id="themeLabel">Night</span>
+            </button>
+
+            <button
+              class="navbar-toggler navbar-toggler-studio d-xl-none"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#primaryNav"
+              aria-controls="primaryNav"
+              aria-expanded="false"
+              aria-label="Toggle navigation menu"
+            >
+              Menu
+            </button>
+          </div>
+
+          <div class="collapse navbar-collapse order-xl-2" id="primaryNav">
+            <ul class="navbar-nav mx-xl-auto align-items-xl-center gap-xl-3 py-3 py-xl-0">
+              <li class="nav-item">
+                <a class="nav-link opening__nav-link" data-nav href="#about">About</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link opening__nav-link" data-nav href="#pathway">Pathway</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link opening__nav-link" data-nav href="#skills">Skills</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link opening__nav-link" data-nav href="#education">Education</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link opening__nav-link" data-nav href="#projects">Projects</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link opening__nav-link" data-nav href="#roadmap">Roadmap</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link opening__nav-link" data-nav href="#journal">Journal</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle opening__nav-link"
+                  href="#resume"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Resume
+                </a>
+                <ul class="dropdown-menu dropdown-menu-studio">
+                  <li>
+                    <a class="dropdown-item" href="#resume">
+                      Resume Summary <span aria-hidden="true">→</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      class="dropdown-item"
+                      href="assets/docs/Muneeb_Ur_Rehman_Resume.pdf"
+                      download="Muneeb_Ur_Rehman_Resume.pdf"
+                    >
+                      Download PDF <span aria-hidden="true">↓</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      class="dropdown-item"
+                      href="assets/docs/Muneeb_Ur_Rehman_Resume.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Open in New Tab <span aria-hidden="true">↗</span>
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link opening__nav-link" data-nav href="#contact">Contact</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+
+      <!-- ── Module 1: Home and Professional Identity ── -->
+      <header class="opening" id="top">
+        <div class="opening__atmosphere" aria-hidden="true"></div>
+        <div class="opening__spot" aria-hidden="true"></div>
+
+        <div class="container-studio">
+          <div class="row align-items-center g-5">
+            <div class="col-lg-7">
+              <div class="opening__meta reveal-load reveal-load--1">
+                <span class="opening__pulse" aria-hidden="true"></span>
+                <span>Lahore, Pakistan. BS CS, 7th semester, graduating June or July 2027.</span>
+              </div>
+
+              <h1 class="opening__brand reveal-load reveal-load--1">
+                <span class="opening__brand-first">Muneeb</span>
+                <span class="opening__brand-last">Ur Rehman</span>
+              </h1>
+
+              <p class="opening__headline reveal-load reveal-load--2">
+                Aspiring AI &amp; Machine Learning Engineer
+              </p>
+
+              <p class="opening__summary reveal-load reveal-load--2">
+                I am a 7th-semester Computer Science student at
+                <strong class="tech-term">UMT Lahore</strong> with hands-on project experience in
+                <strong class="tech-term">Machine Learning</strong>,
+                <strong class="tech-term">Deep Learning</strong>,
+                <strong class="tech-term">Computer Vision</strong>, and
+                <strong class="tech-term">C++ Systems</strong>. Lately I have also been exploring
+                <strong class="tech-term">LLMs</strong>,
+                <strong class="tech-term">RAG</strong>, and
+                <strong class="tech-term">LoRA</strong>. After graduating in June/July 2027, I am
+                looking to start my career as an entry-level AI/ML Engineer in Lahore.
+              </p>
+
+              <div class="d-flex flex-wrap gap-2 mt-4 reveal-load reveal-load--3">
+                <a class="btn-studio btn-studio--primary" href="#projects">
+                  View My Projects
+                  <span class="btn__arrow" aria-hidden="true">↓</span>
+                </a>
+                <a class="btn-studio btn-studio--ghost" href="#contact">Contact Me</a>
+                <a
+                  class="btn-studio btn-studio--ghost"
+                  href="assets/docs/Muneeb_Ur_Rehman_Resume.pdf"
+                  download="Muneeb_Ur_Rehman_Resume.pdf"
+                >
+                  Download Resume (PDF)
+                </a>
+                <a
+                  class="btn-studio btn-studio--ghost"
+                  href="https://github.com/Muneeb2609"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.04c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.82.58A12 12 0 0 0 12 .5z"/>
+                  </svg>
+                  GitHub
+                </a>
+                <a class="btn-studio btn-studio--ghost" href="mailto:sheikhsahib353@gmail.com">
+                  sheikhsahib353@gmail.com
+                </a>
+              </div>
+            </div>
+
+            <div class="col-lg-5 text-center">
+              <figure class="opening__portrait reveal-load reveal-load--3">
+                <img
+                  src="assets/img/muneeb-ur-rehman-passport.jpeg"
+                  alt="Portrait of Muneeb Ur Rehman wearing a dark suit and clear glasses"
+                  width="413"
+                  height="531"
+                  loading="eager"
+                  fetchpriority="high"
+                  decoding="async"
+                />
+              </figure>
+            </div>
+          </div>
+
+          <!-- Brief preview of relevant skills & selected work -->
+          <div class="hero-preview reveal-load reveal-load--4" aria-label="Selected work preview">
+            <p class="hero-preview__label">Selected Academic Work &amp; Core Focus</p>
+            <div class="row g-3">
+              <div class="col-md-4">
+                <a class="hero-preview__link" href="#projects" data-open-case="vehicle-detection">
+                  <span class="hero-preview__kicker">AI / Computer Vision</span>
+                  <span class="hero-preview__title">Vehicle Detection &amp; Surveillance</span>
+                </a>
+              </div>
+              <div class="col-md-4">
+                <a class="hero-preview__link" href="#projects" data-open-case="ranked-platform">
+                  <span class="hero-preview__kicker">Web / Database</span>
+                  <span class="hero-preview__title">Ranked, a Gaming Stats Platform</span>
+                </a>
+              </div>
+              <div class="col-md-4">
+                <a class="hero-preview__link" href="#projects" data-open-case="social-deduction-dsa">
+                  <span class="hero-preview__kicker">C++ / Data Structures</span>
+                  <span class="hero-preview__title">Multiplayer Social Deduction Game</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main id="main-content">
+        <!-- ── Module 2: About Me ── -->
+        <section class="section-studio reveal" id="about" aria-labelledby="about-heading">
+          <div class="container-studio">
+            <div class="section__header">
+              <p class="section__eyebrow">01 / About Me</p>
+              <h2 class="section__title" id="about-heading">The person behind the portfolio</h2>
+              <p class="section__lede">
+                An honest snapshot of where I am academically, what keeps me curious, and how I
+                approach engineering work right now.
+              </p>
+            </div>
+
+            <div class="row g-4">
+              <div class="col-lg-7">
+                <div class="studio-panel">
+                  <p class="studio-panel__label">Personal &amp; Academic Introduction</p>
+                  <p class="mb-3">
+                    I am <strong>Muneeb Ur Rehman</strong>, a 7th-semester
+                    <strong>BS Computer Science</strong> student at the
+                    <strong>University of Management and Technology (UMT), Lahore</strong>
+                    (2023 to Present, expected graduation <strong>June or July 2027</strong>). Before
+                    university, I completed my Intermediate in Computer Science (ICS) at
+                    <strong>Forman Christian College, Lahore</strong> (2021 to 2022).
+                  </p>
+                  <p class="mb-3">
+                    My curiosity spans <strong>Machine Learning</strong>,
+                    <strong>Deep Learning</strong>, <strong>Computer Vision</strong>, and modern
+                    generative AI topics including <strong>LLMs</strong>, <strong>RAG</strong>
+                    (Retrieval-Augmented Generation), and <strong>LoRA</strong> fine-tuning,
+                    alongside clean C++ systems and responsive web frontends.
+                  </p>
+                  <p>
+                    <strong>Honest experience statement:</strong> I do not yet have formal
+                    industry employment or commercial client work. Everything shown in this
+                    portfolio comes from university coursework (1st through 6th semesters) and
+                    academic projects built as I prepare for entry-level AI/ML Engineer roles in
+                    Lahore.
+                  </p>
+                </div>
+              </div>
+
+              <div class="col-lg-5">
+                <div class="studio-panel">
+                  <p class="studio-panel__label">Motivation &amp; Technical Curiosity</p>
+                  <ul class="studio-list">
+                    <li>
+                      <strong>Why AI &amp; ML:</strong> Moving beyond static rules to models that
+                      can learn visual patterns and adapt across noisy traffic and real-world video
+                      conditions.
+                    </li>
+                    <li>
+                      <strong>Current curiosity:</strong> Large Language Models (<strong>LLMs</strong>),
+                      <strong>RAG</strong> architectures, parameter-efficient fine-tuning with
+                      <strong>LoRA</strong>, real-time object tracking, and serving trained models
+                      behind clean web APIs.
+                    </li>
+                    <li>
+                      <strong>Long-term goal:</strong> Build reliable, measurable ML systems whose
+                      failures and limits are understood honestly, not just demo notebooks.
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="col-md-6">
+                <div class="studio-panel">
+                  <p class="studio-panel__label">Strengths Supported by Examples</p>
+                  <ul class="studio-list">
+                    <li>
+                      <strong>Comparative experimentation:</strong> In the Vehicle Detection
+                      project, I benchmarked three transfer-learning backbones (ResNet50, VGG16,
+                      and DenseNet201) with the same preprocessing pipeline instead of picking a
+                      model blindly.
+                    </li>
+                    <li>
+                      <strong>First-principles thinking:</strong> In my DSA project, I implemented
+                      linked lists, FIFO queues, and a binary vote tree manually without relying on
+                      STL containers.
+                    </li>
+                    <li>
+                      <strong>Modular code organization:</strong> Separated headers, business logic,
+                      and persistence across the C++ Armed Management System and PHP/PDO Ranked
+                      platform.
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="col-md-6">
+                <div class="studio-panel">
+                  <p class="studio-panel__label">Professional Values</p>
+                  <ul class="studio-list">
+                    <li>
+                      <strong>Accuracy &amp; honesty:</strong> Distinguishing verified outputs from
+                      work-in-progress goals and acknowledging script bugs or limitations openly.
+                    </li>
+                    <li>
+                      <strong>Reproducibility:</strong> Writing repeatable preprocessing, split,
+                      and evaluation scripts so results can be inspected and re-run.
+                    </li>
+                    <li>
+                      <strong>Accessibility &amp; usability:</strong> Designing interfaces that stay
+                      readable across devices, keyboard-operable, and clear in light or dark mode.
+                    </li>
+                    <li>
+                      <strong>Continuous learning:</strong> Treating every debugging mistake as
+                      documentation for the next project.
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ── Module 3: Career Pathway ── -->
+        <section class="section-studio reveal" id="pathway" aria-labelledby="pathway-heading">
+          <div class="container-studio">
+            <div class="section__header">
+              <p class="section__eyebrow">02 / Career Pathway</p>
+              <h2 class="section__title" id="pathway-heading">
+                Primary Pathway: AI &amp; Machine Learning Engineer
+              </h2>
+              <p class="section__lede">
+                Understanding the profession I am preparing for, what the role actually involves,
+                which opportunities I am targeting, and where my current gaps sit.
+              </p>
+            </div>
+
+            <div class="row g-4 mb-4">
+              <div class="col-lg-6">
+                <div class="studio-panel">
+                  <p class="studio-panel__label">The Role in My Own Words</p>
+                  <p class="mb-3">
+                    An <strong>AI &amp; Machine Learning Engineer</strong> bridges data science and
+                    software engineering. Instead of only training models in isolation, the role
+                    covers framing a measurable problem, preparing clean datasets, running fair
+                    experiments, evaluating errors honestly, and turning the best model into a
+                    dependable software component that users or downstream services can call.
+                  </p>
+                  <p class="mb-0">
+                    <strong>Target entry-level role:</strong> Entry-level / fresh-graduate
+                    <strong>AI &amp; ML Engineer</strong> roles in <strong>Lahore</strong>
+                    (plus AI/ML internships ahead of June or July 2027 graduation).
+                  </p>
+                </div>
+              </div>
+
+              <div class="col-lg-6">
+                <div class="studio-panel">
+                  <p class="studio-panel__label">Typical Responsibilities &amp; Problem Spaces</p>
+                  <ul class="studio-list">
+                    <li>Cleaning, augmenting, and splitting datasets without data leakage.</li>
+                    <li>Training, fine-tuning, and benchmarking baseline vs. deep learning models.</li>
+                    <li>Evaluating precision, recall, F1-score, confusion matrices, and edge cases.</li>
+                    <li>Packaging models into APIs, batch pipelines, or monitoring workflows.</li>
+                    <li>
+                      <strong>Preferred industries &amp; topics:</strong> Applied ML &amp; Deep
+                      Learning products, <strong>LLMs / RAG / LoRA</strong> workflows, and smart
+                      traffic &amp; real-time surveillance analytics.
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="studio-panel mb-4">
+              <p class="studio-panel__label">Current Abilities vs. Required Industry Capabilities</p>
+              <div class="table-responsive">
+                <table class="table table-hover table-studio">
+                  <thead>
+                    <tr>
+                      <th scope="col">Capability Area</th>
+                      <th scope="col">My Current Level</th>
+                      <th scope="col">Industry Internship / Junior Expectation</th>
+                      <th scope="col">Gap Status</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Computer Vision &amp; CNNs</td>
+                      <td>
+                        Trained and benchmarked YOLOv8, ResNet50, VGG16, and DenseNet201 in Keras
+                        across 2,049 traffic frames.
+                      </td>
+                      <td>
+                        Consistent error analysis, dataset versioning, hyperparameter tracking, and
+                        model-size vs. latency trade-offs.
+                      </td>
+                      <td><span class="status-pill status-pill--in-progress">In Progress</span></td>
+                    </tr>
+                    <tr>
+                      <td>Programming &amp; CS Core</td>
+                      <td>
+                        Solid C++ (OOP, custom DSA, file I/O), Python scripting, SQL schemas, and
+                        HTML/CSS/JS/Bootstrap 5.
+                      </td>
+                      <td>
+                        Clean modular Python packages, type hints, unit tests (pytest), and Git PR
+                        workflows.
+                      </td>
+                      <td><span class="status-pill status-pill--in-progress">In Progress</span></td>
+                    </tr>
+                    <tr>
+                      <td>Experiment Tracking &amp; Evaluation</td>
+                      <td>
+                        Used scikit-learn metrics (accuracy, precision, recall, F1) and TensorBoard
+                        callbacks.
+                      </td>
+                      <td>
+                        Reproducible configs, automated evaluation reports, baseline comparisons, and
+                        saved confusion matrices.
+                      </td>
+                      <td><span class="status-pill status-pill--in-progress">In Progress</span></td>
+                    </tr>
+                    <tr>
+                      <td>ML Frameworks &amp; Deployment</td>
+                      <td>
+                        Comfortable with TensorFlow/Keras; limited exposure to PyTorch, FastAPI,
+                        and Docker containers.
+                      </td>
+                      <td>
+                        Serving inference endpoints via FastAPI/REST, Dockerizing environments, and
+                        basic CI checks.
+                      </td>
+                      <td><span class="status-pill status-pill--planned">Priority Gap</span></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="studio-panel">
+              <p class="studio-panel__label">External Career &amp; Technical References</p>
+              <div class="d-flex flex-wrap gap-2">
+                <a
+                  class="btn-studio btn-studio--ghost btn-studio--sm"
+                  href="https://developers.google.com/machine-learning/crash-course"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Google ML Crash Course ↗
+                </a>
+                <a
+                  class="btn-studio btn-studio--ghost btn-studio--sm"
+                  href="https://docs.ultralytics.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Ultralytics YOLOv8 Docs ↗
+                </a>
+                <a
+                  class="btn-studio btn-studio--ghost btn-studio--sm"
+                  href="https://www.tensorflow.org/tutorials/images/transfer_learning"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  TensorFlow Transfer Learning ↗
+                </a>
+                <a
+                  class="btn-studio btn-studio--ghost btn-studio--sm"
+                  href="https://scikit-learn.org/stable/user_guide.html"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  scikit-learn User Guide ↗
+                </a>
+                <a
+                  class="btn-studio btn-studio--ghost btn-studio--sm"
+                  href="https://roadmap.sh/ai-engineer"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  AI Engineer Roadmap ↗
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ── Module 4: Skills and Competencies ── -->
+        <section class="section-studio reveal" id="skills" aria-labelledby="skills-heading">
+          <div class="container-studio">
+            <div class="section__header">
+              <p class="section__eyebrow">03 / Skills &amp; Competencies</p>
+              <h2 class="section__title" id="skills-heading">Tools I work with &amp; honest levels</h2>
+              <p class="section__lede">
+                Every skill below uses descriptive proficiency labels instead of arbitrary
+                percentages, and important claims link directly to project evidence.
+              </p>
+            </div>
+
+            <div class="d-flex flex-wrap gap-2 mb-4" aria-label="Proficiency level legend">
+              <span class="skill-level skill-level--applied">Applied independently in a project</span>
+              <span class="skill-level skill-level--coursework">Practiced in coursework</span>
+              <span class="skill-level skill-level--foundational">Foundational understanding</span>
+            </div>
+
+            <div class="row g-4" id="skillsGrid"></div>
+
+            <div class="row g-4 mt-2">
+              <div class="col-md-6">
+                <div class="studio-panel">
+                  <p class="studio-panel__label">Currently Learning</p>
+                  <ul class="studio-list" id="learningNowList"></ul>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="studio-panel">
+                  <p class="studio-panel__label">Priority Skill Gaps for AI Internships</p>
+                  <ul class="studio-list" id="skillGapsList"></ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ── Module 5: Education and Learning Achievements ── -->
+        <section class="section-studio reveal" id="education" aria-labelledby="education-heading">
+          <div class="container-studio">
+            <div class="section__header">
+              <p class="section__eyebrow">04 / Education &amp; Learning</p>
+              <h2 class="section__title" id="education-heading">Academic foundation</h2>
+              <p class="section__lede">
+                Formal degree progress, relevant coursework mapped to the AI/ML pathway, and
+                self-directed practical exercises.
+              </p>
+            </div>
+
+            <ol class="changelog">
+              <li class="changelog__item">
+                <div class="row g-3">
+                  <div class="col-md-3">
+                    <time class="changelog__range">2023 to Present</time>
+                    <span class="changelog__dot" aria-hidden="true"></span>
+                    <p class="small text-muted-studio mt-2 mb-0 font-mono-studio">
+                      Currently in 7th Semester — expected graduation: June or July 2027
+                    </p>
+                  </div>
+                  <div class="col-md-9">
+                    <h3 class="changelog__company">
+                      University of Management and Technology (UMT), Lahore
+                      <span class="changelog__role">, BS Computer Science</span>
+                    </h3>
+                    <p class="changelog__summary">
+                      Core computing, AI, machine learning, deep learning, database design, and
+                      systems programming.
+                    </p>
+                    <p class="small text-muted-studio mb-2">
+                      <strong>Relevant Coursework &amp; Pathway Connection:</strong>
+                    </p>
+                    <div class="d-flex flex-wrap gap-2 mb-3">
+                      <span class="course-chip">Machine Learning</span>
+                      <span class="course-chip">Deep Learning</span>
+                      <span class="course-chip">Data Structures &amp; Algorithms</span>
+                      <span class="course-chip">Object-Oriented Programming</span>
+                      <span class="course-chip">Database Systems</span>
+                      <span class="course-chip">Cloud Computing</span>
+                      <span class="course-chip">Programming Fundamentals</span>
+                    </div>
+                    <ul class="studio-list">
+                      <li>
+                        <strong>ML &amp; Deep Learning outcome:</strong> Completed end-to-end
+                        transfer-learning image classification benchmarks and YOLOv8 + DeepSORT
+                        video pipeline integration.
+                      </li>
+                      <li>
+                        <strong>DSA &amp; OOP outcome:</strong> Built modular multi-file C++
+                        systems and implemented linked lists, queues, and binary trees from scratch.
+                      </li>
+                      <li>
+                        <strong>Database &amp; Web outcome:</strong> Normalized relational schemas
+                        with foreign keys, role-based access control, and PDO prepared statements.
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </li>
+
+              <li class="changelog__item">
+                <div class="row g-3">
+                  <div class="col-md-3">
+                    <time class="changelog__range">2021 to 2022</time>
+                    <span class="changelog__dot" aria-hidden="true"></span>
+                    <p class="small text-muted-studio mt-2 mb-0 font-mono-studio">Completed</p>
+                  </div>
+                  <div class="col-md-9">
+                    <h3 class="changelog__company">
+                      Forman Christian College, Lahore
+                      <span class="changelog__role">, Intermediate in Computer Science (ICS)</span>
+                    </h3>
+                    <p class="changelog__summary">
+                      Built foundational programming, mathematics, and logical problem-solving
+                      habits before entering BS Computer Science.
+                    </p>
+                  </div>
+                </div>
+              </li>
+
+              <li class="changelog__item">
+                <div class="row g-3">
+                  <div class="col-md-3">
+                    <time class="changelog__range">Certifications</time>
+                    <span class="changelog__dot" aria-hidden="true"></span>
+                    <p class="small text-muted-studio mt-2 mb-0 font-mono-studio">
+                      Transparent Status
+                    </p>
+                  </div>
+                  <div class="col-md-9">
+                    <h3 class="changelog__company">
+                      Independent Learning &amp; Practical Labs
+                    </h3>
+                    <p class="text-muted-studio small mb-2">
+                      I do not currently hold paid or third-party verified industry certifications,
+                      and I do not list uncompleted courses as achievements. Instead, my learning is
+                      evidenced directly through coursework, practical codebases, and the five
+                      documented projects below.
+                    </p>
+                  </div>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </section>
+
+        <!-- ── Module 6: Project Gallery (+ Module 7 trigger) ── -->
+        <section class="section-studio reveal" id="projects" aria-labelledby="projects-heading">
+          <div class="container-studio">
+            <div class="section__header">
+              <p class="section__eyebrow">05 / Project Gallery &amp; Case Studies</p>
+              <h2 class="section__title" id="projects-heading">Things I have built</h2>
+              <p class="section__lede">
+                Five academic projects built across semesters 1 to 6 (this portfolio website itself
+                is not counted), each noting my exact role and ownership. Filter by category, search
+                by technology, expand inline architecture flows, or open the full 13-part case
+                study (including real CSV metrics and training plots for the AI project).
+              </p>
+            </div>
+
+            <div class="filter-bar" role="region" aria-label="Project filters">
+              <div class="d-flex flex-wrap gap-2" id="projectFilters" role="group" aria-label="Filter projects by category">
+                <button type="button" class="filter-chip is-active" data-filter="all" aria-pressed="true">
+                  All (5)
+                </button>
+                <button type="button" class="filter-chip" data-filter="AI / ML" aria-pressed="false">
+                  AI / ML
+                </button>
+                <button type="button" class="filter-chip" data-filter="Web / Database" aria-pressed="false">
+                  Web / Database
+                </button>
+                <button type="button" class="filter-chip" data-filter="C++ / Systems" aria-pressed="false">
+                  C++ / Systems
+                </button>
+              </div>
+
+              <div class="d-flex flex-wrap align-items-center gap-2">
+                <label class="visually-hidden" for="projectSearch">Search projects</label>
+                <input
+                  type="search"
+                  id="projectSearch"
+                  class="search-studio"
+                  placeholder="Search tech or title..."
+                  autocomplete="off"
+                />
+                <button
+                  type="button"
+                  id="resetFiltersBtn"
+                  class="btn-studio btn-studio--ghost btn-studio--sm"
+                >
+                  Reset
+                </button>
+              </div>
+            </div>
+
+            <div id="projectCount" class="small font-mono-studio text-muted-studio mb-3" aria-live="polite"></div>
+            <div class="row g-4" id="projectsGrid"></div>
+            <div id="projectsEmpty" class="empty-state mt-3 d-none" role="status" aria-live="polite">
+              <p class="font-display-studio fs-5 mb-2">No matching projects found</p>
+              <p class="text-muted-studio small mb-3">
+                Try clearing your search term or switching back to all categories.
+              </p>
+              <button
+                type="button"
+                class="btn-studio btn-studio--accent"
+                id="emptyResetBtn"
+              >
+                Show All Projects
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- ── Module 8: Career Roadmap ── -->
+        <section class="section-studio reveal" id="roadmap" aria-labelledby="roadmap-heading">
+          <div class="container-studio">
+            <div class="section__header">
+              <p class="section__eyebrow">06 / Career Roadmap</p>
+              <h2 class="section__title" id="roadmap-heading">12-month development plan</h2>
+              <p class="section__lede">
+                Turning my AI/ML goal into measurable milestones, concrete outputs, learning
+                resources, and clear completion criteria covering the next 12 months.
+              </p>
+            </div>
+
+            <div class="studio-panel mb-4">
+              <div class="row g-3 align-items-center">
+                <div class="col-md-8">
+                  <p class="studio-panel__label mb-1">Overall Milestone Progress</p>
+                  <p class="small text-muted-studio mb-0" id="roadmapSummaryText"></p>
+                </div>
+                <div class="col-md-4">
+                  <div class="progress-studio" role="progressbar" aria-label="Roadmap completion progress" id="roadmapProgressWrap">
+                    <div class="progress-studio__bar" id="roadmapProgressBar" style="width: 0%"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="d-flex flex-wrap gap-2 mb-4" id="roadmapFilters" role="group" aria-label="Filter roadmap milestones">
+              <button type="button" class="filter-chip is-active" data-status="all" aria-pressed="true">
+                All Stages
+              </button>
+              <button type="button" class="filter-chip" data-status="Completed" aria-pressed="false">
+                Completed
+              </button>
+              <button type="button" class="filter-chip" data-status="In Progress" aria-pressed="false">
+                In Progress
+              </button>
+              <button type="button" class="filter-chip" data-status="Planned" aria-pressed="false">
+                Planned
+              </button>
+            </div>
+
+            <div class="row g-4" id="roadmapGrid"></div>
+          </div>
+        </section>
+
+        <!-- ── Module 9: Resume & Professional Profiles ── -->
+        <section class="section-studio reveal" id="resume" aria-labelledby="resume-heading">
+          <div class="container-studio">
+            <div class="section__header">
+              <p class="section__eyebrow">07 / Resume &amp; Profiles</p>
+              <h2 class="section__title" id="resume-heading">Qualifications at a glance</h2>
+              <p class="section__lede">
+                Summary aligned directly with my downloadable PDF resume. Only verified, genuine
+                contact destinations are included.
+              </p>
+            </div>
+
+            <div class="row g-4">
+              <div class="col-lg-5">
+                <div class="studio-panel">
+                  <p class="studio-panel__label">Resume Summary</p>
+                  <h3 class="studio-panel__title">Muneeb Ur Rehman</h3>
+                  <p class="small text-muted-studio font-mono-studio mb-3">
+                    Lahore, Pakistan. BS CS, 7th semester, graduating June or July 2027.
+                  </p>
+                  <p class="mb-3">
+                    Computer Science undergraduate with hands-on academic project experience in AI,
+                    Machine Learning, and Deep Learning (TensorFlow/Keras, YOLOv8, ResNet50, VGG16,
+                    DenseNet201 reaching 93.66% test accuracy, DeepSORT, scikit-learn), strong C++
+                    fundamentals (OOP, custom DSA), and web frontend/database work (HTML, CSS,
+                    JavaScript, Bootstrap 5, PHP PDO, MySQL). Interested in LLMs, RAG, and LoRA;
+                    targeting entry-level AI/ML Engineer roles in Lahore.
+                  </p>
+                  <p class="small text-muted-studio mb-3">
+                    <em>Consistency note:</em> The attached PDF resume is the latest snapshot,
+                    updated to “7th semester”, matching the portfolio text above.
+                  </p>
+                  <ul class="studio-list mb-4">
+                    <li><strong>Education:</strong> BS CS, UMT Lahore (2023 to Present)</li>
+                    <li><strong>Previous:</strong> ICS, Forman Christian College (2021 to 2022)</li>
+                    <li><strong>Projects:</strong> 5 academic projects across AI, Web/DB &amp; C++</li>
+                  </ul>
+
+                  <div class="d-flex flex-wrap gap-2">
+                    <a
+                      class="btn-studio btn-studio--primary"
+                      href="assets/docs/Muneeb_Ur_Rehman_Resume.pdf"
+                      download="Muneeb_Ur_Rehman_Resume.pdf"
+                    >
+                      Download PDF ↓
+                    </a>
+                    <a
+                      class="btn-studio btn-studio--ghost"
+                      href="assets/docs/Muneeb_Ur_Rehman_Resume.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Open PDF ↗
+                    </a>
+                    <button
+                      type="button"
+                      class="btn-studio btn-studio--ghost"
+                      id="toggleResumePreviewBtn"
+                      aria-expanded="false"
+                      aria-controls="resumePreviewPanel"
+                    >
+                      Toggle Preview
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-lg-7">
+                <div class="studio-panel">
+                  <p class="studio-panel__label">Genuine Profiles &amp; Privacy Note</p>
+                  <div class="row g-3 mb-3">
+                    <div class="col-12 col-md-4">
+                      <div class="case-section-block">
+                        <h4>GitHub Profile</h4>
+                        <p class="mb-2">
+                          <a
+                            href="https://github.com/Muneeb2609"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                          >
+                            github.com/Muneeb2609 ↗
+                          </a>
+                        </p>
+                        <p class="small mb-0">Verified active profile.</p>
+                      </div>
+                    </div>
+                    <div class="col-12 col-md-4">
+                      <div class="case-section-block">
+                        <h4>Direct Email</h4>
+                        <p class="mb-2">
+                          <a href="mailto:sheikhsahib353@gmail.com">sheikhsahib353@gmail.com</a>
+                        </p>
+                        <button
+                          type="button"
+                          class="btn-studio btn-studio--ghost btn-studio--sm"
+                          id="copyEmailResumeBtn"
+                        >
+                          Copy Email
+                        </button>
+                      </div>
+                    </div>
+                    <div class="col-12 col-md-4">
+                      <div class="case-section-block">
+                        <h4>Location &amp; Target</h4>
+                        <p class="mb-1">Lahore, Pakistan</p>
+                        <p class="small mb-0">
+                          Entry-level AI/ML Engineer roles in Lahore (graduating June or July 2027).
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                  <p class="small text-muted-studio mb-0">
+                    <strong>Profile &amp; privacy honesty:</strong> My LinkedIn account is
+                    currently restricted, so no broken or inactive LinkedIn link is displayed here.
+                    Personal phone number is kept inside the downloadable PDF resume instead of
+                    public HTML (NFR-10 privacy best practice), and CGPA is intentionally omitted.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div id="resumePreviewPanel" class="mt-4 d-none">
+              <div class="studio-panel">
+                <p class="studio-panel__label mb-2">Embedded PDF Preview</p>
+                <object
+                  class="resume-embed"
+                  data="assets/docs/Muneeb_Ur_Rehman_Resume.pdf"
+                  type="application/pdf"
+                  aria-label="Embedded preview of Muneeb Ur Rehman's resume PDF"
+                >
+                  <p class="p-3 text-muted-studio">
+                    Your browser cannot display embedded PDFs here.
+                    <a href="assets/docs/Muneeb_Ur_Rehman_Resume.pdf" download>
+                      Download Muneeb_Ur_Rehman_Resume.pdf
+                    </a>
+                    directly.
+                  </p>
+                </object>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ── Module 10: Learning Journal ── -->
+        <section class="section-studio reveal" id="journal" aria-labelledby="journal-heading">
+          <div class="container-studio">
+            <div class="section__header">
+              <p class="section__eyebrow">08 / Learning Journal</p>
+              <h2 class="section__title" id="journal-heading">Notes, bugs &amp; reflections</h2>
+              <p class="section__lede">
+                Four original entries drawn from real challenges inside my projects, showing how I
+                investigated them, what worked, and what I would improve next time.
+              </p>
+            </div>
+
+            <div class="row g-4" id="journalGrid"></div>
+          </div>
+        </section>
+      </main>
+
+      <!-- ── Module 11: Contact & Module 12: Footer ── -->
+      <footer class="close" id="contact" aria-labelledby="contact-heading">
+        <div class="container-studio">
+          <div class="row g-5">
+            <div class="col-lg-5">
+              <p class="section__eyebrow">09 / Contact</p>
+              <h2 class="close__title mb-3" id="contact-heading">
+                Open to entry-level AI/ML roles in Lahore.
+              </h2>
+              <p class="text-muted-studio mb-4">
+                The fastest way to reach me is directly by email or through GitHub. I welcome
+                fresh-graduate AI/ML Engineer roles, internships, academic feedback, and
+                collaborations around ML, computer vision, LLMs, RAG, and LoRA.
+              </p>
+
+              <div class="d-flex flex-wrap gap-2 mb-4">
+                <a class="btn-studio btn-studio--primary" href="mailto:sheikhsahib353@gmail.com?subject=Portfolio%20Inquiry%20-%20Muneeb%20Ur%20Rehman">
+                  Email Me Directly
+                </a>
+                <a
+                  class="btn-studio btn-studio--ghost"
+                  href="https://github.com/Muneeb2609"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  GitHub ↗
+                </a>
+                <button
+                  type="button"
+                  class="btn-studio btn-studio--ghost"
+                  id="copyEmailBtn"
+                >
+                  Copy Email
+                </button>
+              </div>
+
+              <div id="copyFeedback" class="small font-mono-studio text-muted-studio mb-3" aria-live="polite"></div>
+
+              <p class="small font-mono-studio text-muted-studio mb-0">
+                BS Computer Science, UMT Lahore, 2023 to Present — expected graduation: June or July 2027<br />
+                Email: <a href="mailto:sheikhsahib353@gmail.com">sheikhsahib353@gmail.com</a>
+              </p>
+            </div>
+
+            <div class="col-lg-7">
+              <div class="studio-panel">
+                <p class="studio-panel__label">Demonstration Contact Form</p>
+
+                <div class="demo-notice mb-3" role="note">
+                  <strong>Important notice:</strong> This static portfolio has no connected backend
+                  mail server. Submitting this form validates your input in the browser and
+                  prepares a draft email link. It does <strong>not</strong> send messages
+                  automatically.
+                </div>
+
+                <form id="contactForm" novalidate>
+                  <div class="row g-3">
+                    <div class="col-md-6">
+                      <label for="contactName" class="form-label form-label-studio">
+                        Full Name <span aria-hidden="true">*</span>
+                      </label>
+                      <input
+                        type="text"
+                        class="form-control form-control-studio"
+                        id="contactName"
+                        name="name"
+                        placeholder="Your name"
+                        required
+                        minlength="2"
+                        aria-describedby="nameError"
+                      />
+                      <div class="invalid-feedback" id="nameError"></div>
+                    </div>
+
+                    <div class="col-md-6">
+                      <label for="contactEmail" class="form-label form-label-studio">
+                        Email Address <span aria-hidden="true">*</span>
+                      </label>
+                      <input
+                        type="email"
+                        class="form-control form-control-studio"
+                        id="contactEmail"
+                        name="email"
+                        placeholder="you@example.com"
+                        required
+                        aria-describedby="emailError"
+                      />
+                      <div class="invalid-feedback" id="emailError"></div>
+                    </div>
+
+                    <div class="col-12">
+                      <label for="contactSubject" class="form-label form-label-studio">
+                        Subject <span aria-hidden="true">*</span>
+                      </label>
+                      <input
+                        type="text"
+                        class="form-control form-control-studio"
+                        id="contactSubject"
+                        name="subject"
+                        placeholder="e.g. AI Internship Opportunity"
+                        required
+                        minlength="4"
+                        aria-describedby="subjectError"
+                      />
+                      <div class="invalid-feedback" id="subjectError"></div>
+                    </div>
+
+                    <div class="col-12">
+                      <label for="contactMessage" class="form-label form-label-studio">
+                        Message <span aria-hidden="true">*</span>
+                      </label>
+                      <textarea
+                        class="form-control form-control-studio"
+                        id="contactMessage"
+                        name="message"
+                        rows="4"
+                        placeholder="Write your message here (at least 15 characters)..."
+                        required
+                        minlength="15"
+                        aria-describedby="messageError"
+                      ></textarea>
+                      <div class="invalid-feedback" id="messageError"></div>
+                    </div>
+
+                    <div class="col-12 d-flex flex-wrap align-items-center justify-content-between gap-2">
+                      <button type="submit" class="btn-studio btn-studio--primary">
+                        Validate &amp; Preview Draft
+                      </button>
+                      <span class="small text-muted-studio">
+                        Privacy: Entries stay in your browser and are not stored or transmitted.
+                      </span>
+                    </div>
+                  </div>
+                </form>
+
+                <div id="formFeedback" class="mt-3" aria-live="polite"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="close__copy d-flex flex-wrap justify-content-end align-items-center gap-3">
+            <div>
+              © <span id="currentYear">2026</span> Muneeb Ur Rehman. Built with HTML, CSS, JS &amp;
+              Bootstrap 5
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <!-- ── Back to Top Control (Module 12) ── -->
+    <button
+      type="button"
+      class="back-to-top"
+      id="backToTop"
+      aria-label="Back to top"
+      title="Back to top"
+    >
+      ↑
+    </button>
+
+    <!-- ── Case Study Modal (Module 7: All 13 required sections) ── -->
+    <div
+      class="modal fade modal-studio"
+      id="caseStudyModal"
+      tabindex="-1"
+      aria-labelledby="caseStudyModalTitle"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-xl modal-dialog-scrollable modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <div>
+              <p class="studio-panel__label mb-1" id="caseStudyModalMeta"></p>
+              <h2 class="modal-title font-display-studio fs-3" id="caseStudyModalTitle">
+                Project Case Study
+              </h2>
+            </div>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close case study"></button>
+          </div>
+          <div class="modal-body" id="caseStudyModalBody"></div>
+          <div class="modal-footer justify-content-between">
+            <span class="small font-mono-studio text-muted-studio" id="caseStudyModalFooterNote"></span>
+            <button type="button" class="btn-studio btn-studio--ghost btn-studio--sm" data-bs-dismiss="modal">
+              Close Case Study
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── Journal Entry Modal (Module 10) ── -->
+    <div
+      class="modal fade modal-studio"
+      id="journalModal"
+      tabindex="-1"
+      aria-labelledby="journalModalTitle"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg modal-dialog-scrollable modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <div>
+              <p class="studio-panel__label mb-1" id="journalModalMeta"></p>
+              <h2 class="modal-title font-display-studio fs-4" id="journalModalTitle">
+                Learning Journal Entry
+              </h2>
+            </div>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close journal entry"></button>
+          </div>
+          <div class="modal-body" id="journalModalBody"></div>
+          <div class="modal-footer">
+            <button type="button" class="btn-studio btn-studio--ghost btn-studio--sm" data-bs-dismiss="modal">
+              Close Entry
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bootstrap 5.3 JS Bundle (Popper included) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Portfolio Structured Data & Application Logic -->
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>

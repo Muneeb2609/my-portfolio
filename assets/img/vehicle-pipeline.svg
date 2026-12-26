@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="AI Vehicle Detection and Smart Surveillance System pipeline diagram">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f1318"/>
+      <stop offset="100%" stop-color="#141920"/>
+    </linearGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#6a9ea5"/>
+    </marker>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <rect x="24" y="24" width="912" height="492" rx="10" fill="none" stroke="#e8e4dc" stroke-opacity="0.12"/>
+  <text x="52" y="64" font-family="Consolas, monospace" font-size="13" fill="#6a9ea5" letter-spacing="2">SYSTEM ARCHITECTURE · FINAL_SURVEILLANCE_SYSTEM.PY</text>
+  <text x="52" y="96" font-family="Georgia, serif" font-size="28" fill="#e8e4dc">YOLOv8 + DeepSORT + DenseNet201 Pipeline</text>
+  <!-- Stage 1 -->
+  <rect x="52" y="155" width="148" height="170" rx="8" fill="#0c0d0f" stroke="#6a9ea5" stroke-opacity="0.55"/>
+  <text x="68" y="186" font-family="Consolas, monospace" font-size="11" fill="#6a9ea5">01 · INPUT</text>
+  <text x="68" y="218" font-family="sans-serif" font-weight="600" font-size="16" fill="#e8e4dc">Traffic Frames</text>
+  <text x="68" y="246" font-family="Consolas, monospace" font-size="11" fill="#9a958c">OpenCV capture</text>
+  <text x="68" y="268" font-family="Consolas, monospace" font-size="11" fill="#9a958c">1,434 train</text>
+  <text x="68" y="286" font-family="Consolas, monospace" font-size="11" fill="#9a958c">307 val · 308 test</text>
+  <line x1="200" y1="240" x2="228" y2="240" stroke="#6a9ea5" stroke-width="2" marker-end="url(#arr)"/>
+  <!-- Stage 2 -->
+  <rect x="234" y="155" width="154" height="170" rx="8" fill="#0c0d0f" stroke="#6a9ea5" stroke-opacity="0.7"/>
+  <text x="250" y="186" font-family="Consolas, monospace" font-size="11" fill="#6a9ea5">02 · DETECT</text>
+  <text x="250" y="218" font-family="sans-serif" font-weight="600" font-size="16" fill="#e8e4dc">YOLOv8</text>
+  <text x="250" y="246" font-family="Consolas, monospace" font-size="11" fill="#9a958c">weights/best.pt</text>
+  <text x="250" y="268" font-family="Consolas, monospace" font-size="11" fill="#9a958c">Bounding boxes</text>
+  <text x="250" y="286" font-family="Consolas, monospace" font-size="11" fill="#9a958c">4 target classes</text>
+  <line x1="388" y1="240" x2="416" y2="240" stroke="#6a9ea5" stroke-width="2" marker-end="url(#arr)"/>
+  <!-- Stage 3 -->
+  <rect x="422" y="155" width="154" height="170" rx="8" fill="#0c0d0f" stroke="#6a9ea5" stroke-opacity="0.7"/>
+  <text x="438" y="186" font-family="Consolas, monospace" font-size="11" fill="#6a9ea5">03 · TRACK</text>
+  <text x="438" y="218" font-family="sans-serif" font-weight="600" font-size="16" fill="#e8e4dc">DeepSORT</text>
+  <text x="438" y="246" font-family="Consolas, monospace" font-size="11" fill="#9a958c">max_age = 30</text>
+  <text x="438" y="268" font-family="Consolas, monospace" font-size="11" fill="#9a958c">Persistent IDs</text>
+  <text x="438" y="286" font-family="Consolas, monospace" font-size="11" fill="#9a958c">counted_ids set()</text>
+  <line x1="576" y1="240" x2="604" y2="240" stroke="#6a9ea5" stroke-width="2" marker-end="url(#arr)"/>
+  <!-- Stage 4 -->
+  <rect x="610" y="155" width="154" height="170" rx="8" fill="#0c0d0f" stroke="#8bb8be" stroke-opacity="0.85"/>
+  <text x="626" y="186" font-family="Consolas, monospace" font-size="11" fill="#8bb8be">04 · CLASSIFY</text>
+  <text x="626" y="218" font-family="sans-serif" font-weight="600" font-size="16" fill="#e8e4dc">DenseNet201</text>
+  <text x="626" y="246" font-family="Consolas, monospace" font-size="11" fill="#9a958c">224x224 RGB crop</text>
+  <text x="626" y="268" font-family="Consolas, monospace" font-size="11" fill="#9a958c">Transfer learning</text>
+  <text x="626" y="286" font-family="Consolas, monospace" font-size="11" fill="#9a958c">vs ResNet50, VGG16</text>
+  <line x1="764" y1="240" x2="792" y2="240" stroke="#6a9ea5" stroke-width="2" marker-end="url(#arr)"/>
+  <!-- Stage 5 -->
+  <rect x="798" y="155" width="110" height="170" rx="8" fill="#0c0d0f" stroke="#6a9ea5" stroke-opacity="0.55"/>
+  <text x="812" y="186" font-family="Consolas, monospace" font-size="11" fill="#6a9ea5">05 · OUT</text>
+  <text x="812" y="218" font-family="sans-serif" font-weight="600" font-size="15" fill="#e8e4dc">Analytics</text>
+  <text x="812" y="246" font-family="Consolas, monospace" font-size="11" fill="#9a958c">Live HUD</text>
+  <text x="812" y="268" font-family="Consolas, monospace" font-size="11" fill="#9a958c">Per-class</text>
+  <text x="812" y="286" font-family="Consolas, monospace" font-size="11" fill="#9a958c">CSV export</text>
+  <!-- Bottom bar -->
+  <rect x="52" y="366" width="856" height="106" rx="8" fill="#0c0d0f" stroke="#e8e4dc" stroke-opacity="0.1"/>
+  <text x="74" y="396" font-family="Consolas, monospace" font-size="11" fill="#6a9ea5" letter-spacing="1.5">TARGET CLASSES &amp; BENCHMARKED MODELS (EVALUATE_MODELS.PY)</text>
+  <rect x="74" y="414" width="90" height="32" rx="4" fill="#6a9ea5" fill-opacity="0.16" stroke="#6a9ea5" stroke-opacity="0.45"/>
+  <text x="119" y="435" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#e8e4dc">0: Car</text>
+  <rect x="176" y="414" width="90" height="32" rx="4" fill="#6a9ea5" fill-opacity="0.16" stroke="#6a9ea5" stroke-opacity="0.45"/>
+  <text x="221" y="435" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#e8e4dc">1: Bus</text>
+  <rect x="278" y="414" width="104" height="32" rx="4" fill="#6a9ea5" fill-opacity="0.16" stroke="#6a9ea5" stroke-opacity="0.45"/>
+  <text x="330" y="435" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#e8e4dc">2: Truck</text>
+  <rect x="394" y="414" width="132" height="32" rx="4" fill="#6a9ea5" fill-opacity="0.16" stroke="#6a9ea5" stroke-opacity="0.45"/>
+  <text x="460" y="435" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#e8e4dc">3: Motorcycle</text>
+  <text x="886" y="435" text-anchor="end" font-family="Consolas, monospace" font-size="12" fill="#9a958c">Metrics: Accuracy · Precision · Recall · F1</text>
+</svg>

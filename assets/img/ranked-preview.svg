@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="Ranked relational database schema diagram">
+  <rect width="960" height="540" fill="#0f1318"/>
+  <rect x="24" y="24" width="912" height="492" rx="10" fill="none" stroke="#e8e4dc" stroke-opacity="0.12"/>
+  <text x="52" y="64" font-family="Consolas, monospace" font-size="13" fill="#6a9ea5" letter-spacing="2">RELATIONAL SCHEMA · RANKED_DB.SQL (MYSQL + PHP PDO)</text>
+  <text x="52" y="96" font-family="Georgia, serif" font-size="28" fill="#e8e4dc">Role-Based Gaming Platform Architecture</text>
+  <!-- Relations -->
+  <line x1="250" y1="220" x2="310" y2="180" stroke="#6a9ea5" stroke-width="1.6" stroke-dasharray="4 4"/>
+  <line x1="250" y1="250" x2="310" y2="345" stroke="#6a9ea5" stroke-width="1.6" stroke-dasharray="4 4"/>
+  <line x1="510" y1="345" x2="570" y2="210" stroke="#6a9ea5" stroke-width="1.6"/>
+  <line x1="510" y1="180" x2="720" y2="330" stroke="#8bb8be" stroke-width="1.6"/>
+  <line x1="770" y1="240" x2="770" y2="305" stroke="#6a9ea5" stroke-width="1.6"/>
+  <line x1="770" y1="210" x2="890" y2="210" stroke="#6a9ea5" stroke-opacity="0.35"/>
+  <!-- Table LogInfo -->
+  <rect x="52" y="150" width="198" height="150" rx="6" fill="#0c0d0f" stroke="#6a9ea5" stroke-opacity="0.7"/>
+  <rect x="52" y="150" width="198" height="34" rx="6" fill="#6a9ea5" fill-opacity="0.18"/>
+  <text x="66" y="172" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#e8e4dc">LogInfo</text>
+  <text x="66" y="206" font-family="Consolas, monospace" font-size="11.5" fill="#8bb8be">PK LoginID INT</text>
+  <text x="66" y="228" font-family="Consolas, monospace" font-size="11.5" fill="#9a958c">UQ Email VARCHAR(100)</text>
+  <text x="66" y="250" font-family="Consolas, monospace" font-size="11.5" fill="#9a958c">Password (hashed)</text>
+  <text x="66" y="272" font-family="Consolas, monospace" font-size="11.5" fill="#9a958c">Role ENUM(user,admin)</text>
+  <!-- Table User -->
+  <rect x="310" y="128" width="200" height="145" rx="6" fill="#0c0d0f" stroke="#e8e4dc" stroke-opacity="0.22"/>
+  <rect x="310" y="128" width="200" height="34" rx="6" fill="#e8e4dc" fill-opacity="0.06"/>
+  <text x="324" y="150" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#e8e4dc">User</text>
+  <text x="324" y="184" font-family="Consolas, monospace" font-size="11.5" fill="#8bb8be">PK UserID INT</text>
+  <text x="324" y="206" font-family="Consolas, monospace" font-size="11.5" fill="#6a9ea5">FK LoginID → LogInfo</text>
+  <text x="324" y="228" font-family="Consolas, monospace" font-size="11.5" fill="#9a958c">Username VARCHAR(100)</text>
+  <text x="324" y="250" font-family="Consolas, monospace" font-size="11.5" fill="#9a958c">AvatarURL · CreatedAt</text>
+  <!-- Table Admin -->
+  <rect x="310" y="300" width="200" height="132" rx="6" fill="#0c0d0f" stroke="#e8e4dc" stroke-opacity="0.22"/>
+  <rect x="310" y="300" width="200" height="34" rx="6" fill="#e8e4dc" fill-opacity="0.06"/>
+  <text x="324" y="322" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#e8e4dc">Admin</text>
+  <text x="324" y="356" font-family="Consolas, monospace" font-size="11.5" fill="#8bb8be">PK AdminID INT</text>
+  <text x="324" y="378" font-family="Consolas, monospace" font-size="11.5" fill="#6a9ea5">FK LoginID → LogInfo</text>
+  <text x="324" y="400" font-family="Consolas, monospace" font-size="11.5" fill="#9a958c">AdminName · Email</text>
+  <!-- Table Game -->
+  <rect x="570" y="128" width="160" height="132" rx="6" fill="#0c0d0f" stroke="#e8e4dc" stroke-opacity="0.22"/>
+  <rect x="570" y="128" width="160" height="34" rx="6" fill="#e8e4dc" fill-opacity="0.06"/>
+  <text x="584" y="150" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#e8e4dc">Game</text>
+  <text x="584" y="184" font-family="Consolas, monospace" font-size="11.5" fill="#8bb8be">PK GameID INT</text>
+  <text x="584" y="206" font-family="Consolas, monospace" font-size="11.5" fill="#9a958c">UQ GameName</text>
+  <text x="584" y="228" font-family="Consolas, monospace" font-size="11.5" fill="#6a9ea5">FK AddedBy → Admin</text>
+  <!-- Table GameRank -->
+  <rect x="752" y="128" width="156" height="132" rx="6" fill="#0c0d0f" stroke="#e8e4dc" stroke-opacity="0.22"/>
+  <rect x="752" y="128" width="156" height="34" rx="6" fill="#e8e4dc" fill-opacity="0.06"/>
+  <text x="766" y="150" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#e8e4dc">GameRank</text>
+  <text x="766" y="184" font-family="Consolas, monospace" font-size="11.5" fill="#8bb8be">PK RankID INT</text>
+  <text x="766" y="206" font-family="Consolas, monospace" font-size="11.5" fill="#6a9ea5">FK GameID → Game</text>
+  <text x="766" y="228" font-family="Consolas, monospace" font-size="11.5" fill="#9a958c">RankName · MinPoints</text>
+  <!-- Table UserRank -->
+  <rect x="570" y="300" width="338" height="132" rx="6" fill="#0c0d0f" stroke="#6a9ea5" stroke-opacity="0.7"/>
+  <rect x="570" y="300" width="338" height="34" rx="6" fill="#6a9ea5" fill-opacity="0.18"/>
+  <text x="584" y="322" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#e8e4dc">UserRank (Leaderboard Core)</text>
+  <text x="584" y="356" font-family="Consolas, monospace" font-size="11.5" fill="#8bb8be">PK UserRankID INT</text>
+  <text x="584" y="378" font-family="Consolas, monospace" font-size="11.5" fill="#6a9ea5">FK UserID · FK GameID · FK RankID</text>
+  <text x="584" y="400" font-family="Consolas, monospace" font-size="11.5" fill="#9a958c">Points INT DEFAULT 0 · LastUpdated TIMESTAMP</text>
+  <!-- Footer -->
+  <text x="52" y="480" font-family="Consolas, monospace" font-size="12" fill="#9a958c">Security: password_verify() · PHP Sessions · PDO Prepared Statements · Separate Admin &amp; User Dashboards</text>
+</svg>

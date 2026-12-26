@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="Console-Based Multiplayer Social Deduction Game data structures diagram">
+  <defs>
+    <marker id="arr2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#6a9ea5"/>
+    </marker>
+  </defs>
+  <rect width="960" height="540" fill="#0f1318"/>
+  <rect x="24" y="24" width="912" height="492" rx="10" fill="none" stroke="#e8e4dc" stroke-opacity="0.12"/>
+  <text x="52" y="64" font-family="Consolas, monospace" font-size="13" fill="#6a9ea5" letter-spacing="2">CUSTOM DATA STRUCTURES · PROJECTDSA/MAIN.CPP (511 LOC)</text>
+  <text x="52" y="96" font-family="Georgia, serif" font-size="28" fill="#e8e4dc">Manual Memory Structures Without STL</text>
+  <!-- Linked list -->
+  <rect x="52" y="148" width="260" height="190" rx="8" fill="#0c0d0f" stroke="#6a9ea5" stroke-opacity="0.7"/>
+  <text x="72" y="180" font-family="Consolas, monospace" font-size="12" fill="#8bb8be">SINGLY LINKED LIST</text>
+  <text x="72" y="206" font-family="sans-serif" font-weight="600" font-size="18" fill="#e8e4dc">PlayerNode</text>
+  <rect x="72" y="226" width="60" height="36" rx="4" fill="#6a9ea5" fill-opacity="0.16" stroke="#6a9ea5"/>
+  <text x="102" y="249" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#e8e4dc">P1</text>
+  <line x1="132" y1="244" x2="148" y2="244" stroke="#6a9ea5" marker-end="url(#arr2)"/>
+  <rect x="152" y="226" width="60" height="36" rx="4" fill="#6a9ea5" fill-opacity="0.16" stroke="#6a9ea5"/>
+  <text x="182" y="249" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#e8e4dc">P2</text>
+  <line x1="212" y1="244" x2="228" y2="244" stroke="#6a9ea5" marker-end="url(#arr2)"/>
+  <rect x="232" y="226" width="60" height="36" rx="4" fill="#6a9ea5" fill-opacity="0.16" stroke="#6a9ea5"/>
+  <text x="262" y="249" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#e8e4dc">P3</text>
+  <text x="72" y="294" font-family="Consolas, monospace" font-size="11" fill="#9a958c">name · role · votes</text>
+  <text x="72" y="314" font-family="Consolas, monospace" font-size="11" fill="#9a958c">isEliminated · next*</text>
+  <!-- Queue -->
+  <rect x="350" y="148" width="260" height="190" rx="8" fill="#0c0d0f" stroke="#6a9ea5" stroke-opacity="0.7"/>
+  <text x="370" y="180" font-family="Consolas, monospace" font-size="12" fill="#8bb8be">FIFO TURN QUEUE</text>
+  <text x="370" y="206" font-family="sans-serif" font-weight="600" font-size="18" fill="#e8e4dc">CustomQueue</text>
+  <rect x="370" y="226" width="218" height="38" rx="4" fill="#e8e4dc" fill-opacity="0.04" stroke="#e8e4dc" stroke-opacity="0.24"/>
+  <text x="386" y="250" font-family="Consolas, monospace" font-size="11" fill="#e8e4dc">front → [P1] [P2] [P3] ← rear</text>
+  <text x="370" y="294" font-family="Consolas, monospace" font-size="11" fill="#9a958c">Linked QueueNode pointers</text>
+  <text x="370" y="314" font-family="Consolas, monospace" font-size="11" fill="#9a958c">Fair round-by-round turns</text>
+  <!-- Binary Vote Tree -->
+  <rect x="648" y="148" width="260" height="190" rx="8" fill="#0c0d0f" stroke="#8bb8be" stroke-opacity="0.8"/>
+  <text x="668" y="180" font-family="Consolas, monospace" font-size="12" fill="#8bb8be">BINARY VOTE TREE</text>
+  <text x="668" y="206" font-family="sans-serif" font-weight="600" font-size="18" fill="#e8e4dc">VoteNode</text>
+  <circle cx="778" cy="236" r="16" fill="#6a9ea5" fill-opacity="0.2" stroke="#6a9ea5"/>
+  <text x="778" y="240" text-anchor="middle" font-family="Consolas, monospace" font-size="10" fill="#e8e4dc">root</text>
+  <line x1="764" y1="248" x2="730" y2="274" stroke="#6a9ea5"/>
+  <line x1="792" y1="248" x2="826" y2="274" stroke="#6a9ea5"/>
+  <circle cx="724" cy="284" r="14" fill="#0c0d0f" stroke="#6a9ea5"/>
+  <text x="724" y="288" text-anchor="middle" font-family="Consolas, monospace" font-size="10" fill="#9a958c">L</text>
+  <circle cx="832" cy="284" r="14" fill="#0c0d0f" stroke="#6a9ea5"/>
+  <text x="832" y="288" text-anchor="middle" font-family="Consolas, monospace" font-size="10" fill="#9a958c">R</text>
+  <text x="668" y="318" font-family="Consolas, monospace" font-size="11" fill="#9a958c">Tally votes per playerName</text>
+  <!-- Bottom flow -->
+  <rect x="52" y="374" width="856" height="92" rx="8" fill="#0c0d0f" stroke="#e8e4dc" stroke-opacity="0.1"/>
+  <text x="74" y="408" font-family="Consolas, monospace" font-size="12" fill="#6a9ea5">GAME LOOP &amp; PERSISTENCE</text>
+  <text x="74" y="438" font-family="Consolas, monospace" font-size="12.5" fill="#e8e4dc">Random Role Assignment → Turn Rotation → Voting &amp; Elimination → Win Check → fstream Event Log</text>
+</svg>
