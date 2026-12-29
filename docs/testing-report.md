@@ -21,4 +21,4 @@
 ## Known Limitations
 - Bootstrap 5.3 CSS/JS and Google Fonts load via CDN; an offline machine falls back gracefully to system fonts (`Georgia`, `Helvetica`, `Consolas`) while local `Headcorps` fonts always load.
 - Contact form is intentionally client-side only (demonstration mode) until connected to a server or approved form endpoint.
-- Embedded PDF preview relies on browser PDF viewer support; direct Download/Open links remain available as fallback.
+- Embedded PDF preview relies on browser PDF viewer support, which desktop browsers provide and **mobile browsers (Android/iOS Chrome, Safari) do not**. On mobile the toggle swaps the embed for an "Open Resume / Download PDF" action panel instead of a broken inline viewer; direct Download/Open links remain available everywhere as fallback.

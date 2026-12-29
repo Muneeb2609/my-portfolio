@@ -732,7 +732,20 @@
   function initResumePreview() {
     const btn = document.getElementById("toggleResumePreviewBtn");
     const panel = document.getElementById("resumePreviewPanel");
+    const embed = panel ? panel.querySelector(".resume-embed") : null;
+    const notice = document.getElementById("resumeMobileNotice");
     if (!btn || !panel) return;
+
+    // Mobile browsers (Android/iOS Chrome, Safari) have no inline PDF viewer, so
+    // <object data="*.pdf"> renders blank or the raw fallback text. Detect them
+    // once and show an actionable notice instead of a broken preview box.
+    const isMobileLike =
+      /Mobi|Android|iPhone|iPad|iPod/i.test(navigator.userAgent) ||
+      (navigator.maxTouchPoints > 1 && window.matchMedia("(pointer: coarse)").matches);
+    if (isMobileLike && embed && notice) {
+      embed.classList.add("d-none");
+      notice.classList.remove("d-none");
+    }
 
     btn.addEventListener("click", () => {
       const hidden = panel.classList.toggle("d-none");

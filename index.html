@@ -937,14 +937,57 @@
                   type="application/pdf"
                   aria-label="Embedded preview of Muneeb Ur Rehman's resume PDF"
                 >
-                  <p class="p-3 text-muted-studio">
-                    Your browser cannot display embedded PDFs here.
-                    <a href="assets/docs/Muneeb_Ur_Rehman_Resume.pdf" download>
-                      Download Muneeb_Ur_Rehman_Resume.pdf
-                    </a>
-                    directly.
-                  </p>
+                  <div class="resume-embed__fallback">
+                    <p class="resume-embed__fallback-title">
+                      This browser can't display PDFs inline.
+                    </p>
+                    <p class="resume-embed__fallback-text">
+                      Mobile browsers don't support embedded PDF viewers. Open the resume in a
+                      new tab or download it directly:
+                    </p>
+                    <div class="d-flex flex-wrap gap-2">
+                      <a
+                        class="btn-studio btn-studio--primary"
+                        href="assets/docs/Muneeb_Ur_Rehman_Resume.pdf"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        Open Resume ↗
+                      </a>
+                      <a
+                        class="btn-studio btn-studio--ghost"
+                        href="assets/docs/Muneeb_Ur_Rehman_Resume.pdf"
+                        download="Muneeb_Ur_Rehman_Resume.pdf"
+                      >
+                        Download PDF ↓
+                      </a>
+                    </div>
+                  </div>
                 </object>
+                <div id="resumeMobileNotice" class="resume-embed__fallback d-none">
+                  <p class="resume-embed__fallback-title">Mobile preview unavailable</p>
+                  <p class="resume-embed__fallback-text">
+                    Mobile browsers don't include an embedded PDF viewer, so the resume can't be
+                    shown inline here. Open it in a new tab or download it directly:
+                  </p>
+                  <div class="d-flex flex-wrap gap-2">
+                    <a
+                      class="btn-studio btn-studio--primary"
+                      href="assets/docs/Muneeb_Ur_Rehman_Resume.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Open Resume ↗
+                    </a>
+                    <a
+                      class="btn-studio btn-studio--ghost"
+                      href="assets/docs/Muneeb_Ur_Rehman_Resume.pdf"
+                      download="Muneeb_Ur_Rehman_Resume.pdf"
+                    >
+                      Download PDF ↓
+                    </a>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
